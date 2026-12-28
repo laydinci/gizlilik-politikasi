@@ -1,5 +1,5 @@
 # Gizlilik Politikası - Akort Pro - Gitar & Bağlama (com.laydinci.akort), geliştirici: Laser Aydıncı
-Son Güncelleme Tarihi: 2026-12-28
+Son Güncelleme Tarihi: 2026-12-29
 
 English version below.
 
@@ -28,7 +28,7 @@ Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'deki kullanıcılara, re
 Bunların dışında uygulama hiçbir kişisel veriyi üçüncü taraflarla paylaşmaz.
 
 ## 4. Veri Güvenliği
-Kullanıcı verilerinin güvenliğine önem veriyoruz. Uygulama içi tercihler gibi veriler cihazınızda güvenli bir şekilde saklanır. Kromatik akort internet gerektirmez; ücretsiz sürümde enstrüman akordu ve şarkı analizi internet ister. İnternet reklamlar ve satın alma için kullanılır.
+Kullanıcı verilerinin güvenliğine önem veriyoruz. Uygulama içi tercihler gibi veriler cihazınızda güvenli bir şekilde saklanır. Kromatik akort internet gerektirmez; ücretsiz sürümde enstrüman akordu ve şarkı analizi internet ister. İnternet reklamlar ve satın alma için kullanılır. Uygulama ayrıca internet bağlantısı olup olmadığını anlamak için google.com, cloudflare.com ve apple.com adlarını sorgular; Premium hakkı doğrulanırken güncel saati Google'dan okur. Bu sırada IP adresiniz dışında bilgi gönderilmez.
 
 Tercihleriniz siz uygulamayı kaldırana ya da verilerini silene kadar telefonda kalır. Reklam kimliğinizi telefon ayarlarından (Google › Reklamlar) sıfırlayabilir ya da silebilirsiniz. Veri silme istekleri için: laser.aydinci1977@gmail.com. AdMob verileri Google'da, Google'ın gizlilik politikasına göre saklanır.
 
@@ -49,7 +49,7 @@ Bu uygulamayı kullanarak bu gizlilik politikasını kabul etmiş olursunuz.
 ---
 
 # Privacy Policy (English) - Akort Pro - Gitar & Bağlama (com.laydinci.akort), developer: Laser Aydıncı
-Last updated: 2026-12-28
+Last updated: 2026-12-29
 
 ## 1. About the App
 Akort is a mobile app developed for tuning musical instruments. This privacy policy explains how the app collects, uses and protects user data.
@@ -76,7 +76,7 @@ Users in the European Economic Area, the United Kingdom and Switzerland are show
 Apart from these, the app does not share any personal data with third parties.
 
 ## 4. Data Security
-We care about the security of user data. Data such as in-app preferences is stored securely on your device. Chromatic tuning does not require the internet; in the free version, instrument tuning and song analysis need the internet. The internet is used for ads and purchases.
+We care about the security of user data. Data such as in-app preferences is stored securely on your device. Chromatic tuning does not require the internet; in the free version, instrument tuning and song analysis need the internet. The internet is used for ads and purchases. The app also looks up the names google.com, cloudflare.com and apple.com to see whether the internet is available, and reads the current time from Google when verifying Premium. Nothing other than your IP address is sent in the process.
 
 Your preferences stay on your phone until you uninstall the app or clear its data. You can reset or delete your advertising ID in your phone's settings (Google › Ads). For data deletion requests: laser.aydinci1977@gmail.com. AdMob data is stored by Google under Google's privacy policy.
 
